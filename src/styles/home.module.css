@@ -1,0 +1,10 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero {
+  font-size: 2rem;
+  font-weight: bold;
+}
